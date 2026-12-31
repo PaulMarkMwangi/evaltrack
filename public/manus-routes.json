@@ -1,0 +1,6 @@
+{
+  "routes": [
+    { "path": "/", "title": "EvalTrack dashboard" },
+    { "path": "/history", "title": "Evaluation history" }
+  ]
+}
